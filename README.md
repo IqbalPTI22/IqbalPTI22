@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9fe2d8b6-8a06-49c2-aab2-e165c9eaa71a" alt="Meguru Inaba Banner" width="100%" />
+  <img src="XXXhttps://github.com/user-attachments/assets/9fe2d8b6-8a06-49c2-aab2-e165c9eaa71a" alt="Banner" width="100%" />
 </p>
 
 <h3 align="left">📫 How to reach me:</h3>
